@@ -5,7 +5,7 @@ Origin: apt-gh
 Label: apt-gh
 Suite: noble
 Codename: noble
-Date: Thu, 03 Dec 2026 15:05:46 +0000
+Date: Fri, 04 Dec 2026 13:30:39 +0000
 Architectures: amd64 all
 Components: main
 Description: Ubuntu APT Mirror hosted on GitHub
@@ -15,7 +15,7 @@ MD5Sum:
  c41317070b482d5b4bce0f79f04a20e3          1401128 main/binary-amd64/Packages.xz
  615577c1060b35ed4d5244a188bd8815               80 main/binary-amd64/Release
  d41d8cd98f00b204e9800998ecf8427e                0 main/binary-all/Packages
- 50b9a99f45a12d35fb3967568033b08a               20 main/binary-all/Packages.gz
+ 9397507b3f5a922383d9c81a6bbc4bf9               20 main/binary-all/Packages.gz
  8dc5aea5b03dff8595f096f9e368e888               32 main/binary-all/Packages.xz
  5761e6bf9b48c39c3ce43d4f04b3c01a               78 main/binary-all/Release
 SHA1:
@@ -24,7 +24,7 @@ SHA1:
  b4e2e6b2cade837e9e28e32198eee4508c18df07          1401128 main/binary-amd64/Packages.xz
  2f4e481bc58bc0f677693dd5cb944b4d5aab5bd5               80 main/binary-amd64/Release
  da39a3ee5e6b4b0d3255bfef95601890afd80709                0 main/binary-all/Packages
- 5ae6180423b561f75556d1f6c0486b0d2882501b               20 main/binary-all/Packages.gz
+ 2f2547bbf59b089c082b65aead134183115d5191               20 main/binary-all/Packages.gz
  9746882f4236fa1c3a8f86be2f1d9c46680c0b10               32 main/binary-all/Packages.xz
  07e09685d8ae78e92a40f7ee8201f593d1a72a0c               78 main/binary-all/Release
 SHA256:
@@ -33,23 +33,23 @@ SHA256:
  ee62ec98c5e0b821b264d1178187e2fc6e7e9858b8dfc05d2fae95449b72a40f          1401128 main/binary-amd64/Packages.xz
  303a48e6ea00661d3ef0e0ee860d7b0e9dca1f6dd76895b7a15eecbd93ca9b7b               80 main/binary-amd64/Release
  e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855                0 main/binary-all/Packages
- a55e6633d92b32aeae6137e4bb70ab403481d9727ed8d436c72a16a4258e46a9               20 main/binary-all/Packages.gz
+ 0c5986c8cd298b928f90b53d60998c8622d7ff24ae6f04ee2d7f926596c2225d               20 main/binary-all/Packages.gz
  0040f94d11d0039505328a90b2ff48968db873e9e7967307631bf40ef5679275               32 main/binary-all/Packages.xz
  08723f42976924b90837922f064d806fcf23c655693cdf04366d3e6ff902cd08               78 main/binary-all/Release
 -----BEGIN PGP SIGNATURE-----
 
-iQJSBAEBCgA8FiEE/2hgto1xxL3y6Q0dVxdHGlb0OcgFAmsRhUoeHG1pcnJvckBh
-cHQtZGVmaW5pc2kucGFnZXMuZGV2AAoJEFcXRxpW9DnIkZMP/1DsrYuyJ9E05ZYz
-lC0G2cD4ww0MYFaotdKQd4WnQK9PgvyY3SsjgxEQi80qIYZ6yjpdh2OsxdHF7o9B
-lfIPKcL+T1mrdRNPXCMkUq8y4rNEH5B7PPzs+W/344Ox985b1Lcn0ihofjyCyl6T
-mHRYUq1MmwrC/7hsIQHZ+brPzk/wxyXrG4pqnRhZC2qAuiFk8KV1zCnInqshavdz
-Nk3W91Zu3NQXSGJ1n7W/u32Oew2r9k7bjo1UDgaWxmCP26gVZfFqs6WiR5PVqoKZ
-XWrbxaZvNcG/0KksigIOGYjcGkKpDtsiEWP77DnGvzxPKIA4p+ogmG0C7qcdRubl
-b7xMHwftqZAFipCnyZ1xC04WEo2T3jW5AZdN7AsM6vxatoSjkKnWbPErMt7qkR5v
-BeBU+VeVcOOGT+N5DByJo50wMB2s1vkRbiuQGBPaj3LiCom0zFwuka5M4FldOmst
-1AzO8ypvMZXN9DCer1JyX5lYjgKjGn9E2rrw91tlqW7rmR6CBCH7oJsVHL65LN2G
-wYRIkpnfd9zmyf/2xY5e/Vdh2ABUV+R7eNBsz/HvM6NXhT0lBTOyMtNdsqs9FMUP
-oCEaOx05oon9ENzb7LS00Qv6fVG5ng5QRHU57ehsW8AzRIitdDV/WJXmCPQewCVb
-0gQx1uUwaYplpcjrm2xDq9+PY9CE
-=yClj
+iQJSBAEBCgA8FiEE/2hgto1xxL3y6Q0dVxdHGlb0OcgFAmsSwH8eHG1pcnJvckBh
+cHQtZGVmaW5pc2kucGFnZXMuZGV2AAoJEFcXRxpW9DnIs6UP/AqP67H5gBqI+bDc
+0XdNQWG+Fp7vnoHwIkcEGjvFWGGCYYo10IrJxmjL08w0/fVcQqaKtfn+OdF5qj2g
+NWVat9bNRyShBl5MZ+4QLC6Dfplua7Asc7w1/mF2TgC+mIxwriGEW0O4MCym94Ss
+LIY/OGDqdiZdTHbeSf72VKNKE1chSD5UGDmR7dA8CxMziwGDb1D9N2XmF3ct21Y9
+D+fPFZr3V+9PNcp3m6LTkCop6YPjp/JDUxCgPj4XAb2SksFqIA5c/80zgKwOskzh
+QhEAbErYWw7h2mcSUIdZT8JowLB4baVYI2Uu1uTdEkHao4GXrxlNx/j9+F1SVHsQ
+77gb/x32j1NK8i7cGi8bTkz9OC0MbPrHf8OpqpW3r7V2CHsbkcTyw2yd45gUBdzB
+oBcx7R8VjNpKKARDTB7G37VTiG0gaZHUpr2/mfDcOdkDrGWbbWFZAj/J+nUgf/k3
+eDXnqZ78aoVR6nO8R2uspX5Zawfi5PG5j1cnCojLZ8CNr5985Ooe1bDus/xbzRW9
+srs/HiBT5kfbQKpV4c81mYNw8Hr0j2M/zy7yPamcUKohBRjocV46imLBcZYACBPG
+93JLcmmiMEpaEWh3ooMGLFhrAoQjI4Hx398kI5ZVyEhO1kudchgcJcaphv1xiWYe
+QsqAnf7KNEZqdMiaSVSqcGmqvLvc
+=ktaN
 -----END PGP SIGNATURE-----
